@@ -1,0 +1,6 @@
+# Gitleaks findings that are not secrets (fingerprints from `gitleaks git`).
+# tests/test_infrared.py: "key1" is an infrared code in a Tuya send_ir
+# command, matched by the generic-api-key rule. Upstream commits.
+3747ada91b701b8e2858e39603551a0bc598dbda:tests/test_infrared.py:generic-api-key:126
+2c91850e2494a22d6160b6454a8be8eda328eb7d:tests/test_infrared.py:generic-api-key:126
+01f6642083850af8cfb6f8d152a8a16cba37d64c:tests/test_infrared.py:generic-api-key:126
